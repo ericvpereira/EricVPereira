@@ -334,6 +334,10 @@ My current objective is to evolve from **Junior Developer → solid Backend Engi
 
 <p align="center">
 
+<a href="https://www.linkedin.com/in/ervp/">
+  <img src="https://img.shields.io/badge/LinkedIn-ERIC_VIEIRA-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
 <a href="https://github.com/ericvpereira">
   <img src="https://img.shields.io/badge/GitHub-ERICPEREIRA-00F7FF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
