@@ -133,7 +133,8 @@ TESTING
 
 ---
 
-# 🚀 `CURRENT PROJECT`
+# 🚀 `PROJECTS`
+
 
 ## 📡 SPRING BOOT PHONEBOOK API
 
@@ -198,6 +199,18 @@ ERRORS:  0
 * PostgreSQL
 * Flyway migrations
 * Environment variables
+
+### 🔗 Phonebook repository
+
+[**Explore Phonebook API →**](https://github.com/ericvpereira/springboot-phonebook)
+
+---
+
+## 🛒 E-COMMERCE API — IN DEVELOPMENT
+
+Backend learning project built with **Java and Spring Boot**, exploring domain modeling, persistence with **PostgreSQL**, and automated testing as development progresses.
+
+[**Follow E-commerce API →**](https://github.com/ericvpereira/ecommerce-springboot)
 
 ---
 
